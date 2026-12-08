@@ -1,0 +1,220 @@
+{
+  "theme": "dark",
+  "app_archetype": "THE PERFORMANCE PRO / CYBER-TACTICAL SEC-OPS",
+  "archetype_rationale": "PatchGuard is a mission-critical vulnerability & patch management command center for SecOps engineers and sysadmins. High-contrast dark tactical surfaces with crisp 1px borders, precise monospace metrics, vivid severity status indicators (Critical Ruby, High Amber, Medium Topaz, Low Slate, Resolved Emerald, Electric Cyan accents) create an authoritative, ultra-responsive security operations dashboard tailored for desktop power users.",
+  "locale_conventions": {
+    "date_format": "DD/MM/YYYY, HH:mm:ss IST / UTC toggle",
+    "number_format": "en-IN standard digit grouping support for metrics where applicable"
+  },
+  "typography": {
+    "font_family_heading": "Manrope Variable, sans-serif",
+    "font_family_sans": "Geist Variable, sans-serif",
+    "font_family_mono": "Geist Mono Variable, JetBrains Mono, monospace",
+    "font_source_imports": [
+      "@fontsource-variable/manrope",
+      "@fontsource-variable/geist",
+      "@fontsource-variable/geist-mono"
+    ],
+    "scale_px": {
+      "display": 48,
+      "h1": 36,
+      "h2": 28,
+      "h3": 20,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "headings": "font-heading font-bold tracking-tight text-slate-100",
+      "body": "font-sans text-sm md:text-base leading-relaxed text-slate-300",
+      "labels_mono": "font-mono text-xs uppercase tracking-[0.15em] text-slate-400 font-medium",
+      "metrics": "font-mono font-bold tracking-tight text-white",
+      "cve_badges": "font-mono text-xs font-semibold px-2 py-0.5 rounded border"
+    }
+  },
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#090D14",
+        "on_bg": "#F1F5F9",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#0F172A",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "card_elevated",
+        "kind": "solid",
+        "bg": "#131E33",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#A0ABC0"
+      },
+      {
+        "name": "sidebar",
+        "kind": "solid",
+        "bg": "#0B1120",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "hero_banner",
+        "kind": "gradient",
+        "contrast_against": "#0D1829",
+        "guarantee": "scrim: linear-gradient(135deg, rgba(13,24,41,0.95), rgba(15,23,42,0.98))",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#38BDF8",
+          "error": "#F87171",
+          "success": "#34D399"
+        }
+      },
+      {
+        "name": "badge_critical",
+        "kind": "solid",
+        "bg": "#450A0A",
+        "on_bg": "#FECACA",
+        "on_bg_muted": "#F87171"
+      },
+      {
+        "name": "badge_high",
+        "kind": "solid",
+        "bg": "#451A03",
+        "on_bg": "#FED7AA",
+        "on_bg_muted": "#FB923C"
+      },
+      {
+        "name": "badge_medium",
+        "kind": "solid",
+        "bg": "#422006",
+        "on_bg": "#FEF08A",
+        "on_bg_muted": "#FACC15"
+      },
+      {
+        "name": "badge_low",
+        "kind": "solid",
+        "bg": "#1E293B",
+        "on_bg": "#E2E8F0",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "badge_resolved",
+        "kind": "solid",
+        "bg": "#064E3B",
+        "on_bg": "#A7F3D0",
+        "on_bg_muted": "#34D399"
+      },
+      {
+        "name": "terminal_drawer",
+        "kind": "solid",
+        "bg": "#060A11",
+        "on_bg": "#E2E8F0",
+        "on_bg_muted": "#64748B"
+      }
+    ],
+    "accent": "#0284C7",
+    "on_accent": "#FFFFFF",
+    "accent_hover": "#0369A1",
+    "border_subtle": "#1E293B",
+    "border_highlight": "#334155",
+    "severity_colors": {
+      "critical": "#EF4444",
+      "high": "#F97316",
+      "medium": "#F59E0B",
+      "low": "#64748B",
+      "resolved": "#10B981"
+    }
+  },
+  "entry_surfaces": {
+    "/": "tactical SecOps dashboard — top command status bar + 5-step workflow stepper, 4-stat metric cluster, fleet posture ring & severity breakdown charts, and active system fleet data table with quick agent-scan trigger",
+    "/systems": "managed fleet matrix — search, OS/agent status filters, bulk-scan trigger, and systems table with direct inventory & vulnerability expansion drawer",
+    "/vulnerabilities": "threat & advisory intelligence matrix — CVSS score sorting, CVE search, exploit availability badges, affected software mapping, and recommended patch linkage",
+    "/patches": "patch deployment center — missing updates queue, severity breakdown, batch approval checklist, and one-click 'Push & Deploy Patches' modal with simulated live install progress",
+    "/activity": "audit & deployment event log — chronological timeline of scans, vulnerability discoveries, patch installations, rollout success/failure receipts and rollback safeguards"
+  },
+  "grids_and_layouts": {
+    "app_shell": "flex h-screen w-screen overflow-hidden bg-[#090D14] text-slate-100",
+    "sidebar": "w-64 border-r border-[#1E293B] bg-[#0B1120] flex flex-col justify-between shrink-0 p-4",
+    "main_content": "flex-1 flex flex-col overflow-y-auto min-w-0 bg-[#090D14]",
+    "top_navbar": "h-16 border-b border-[#1E293B] bg-[#0B1120]/80 backdrop-blur-md px-6 flex items-center justify-between sticky top-0 z-30",
+    "dashboard_grid": "p-6 lg:p-8 space-y-6 max-w-7xl mx-auto w-full",
+    "stats_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4",
+    "charts_split": "grid grid-cols-1 lg:grid-cols-12 gap-6",
+    "table_container": "rounded-lg border border-[#1E293B] bg-[#0F172A] overflow-hidden shadow-sm"
+  },
+  "component_hierarchy": [
+    {
+      "name": "AppShell & Navigation",
+      "path": "frontend/src/components/layout/AppShell.tsx",
+      "description": "Left tactical sidebar with brand logo, live agent fleet status indicator, nav tabs (Dashboard, Systems, Vulnerabilities, Patch Queue, Activity Log), and quick Fleet Scan button."
+    },
+    {
+      "name": "WorkflowBanner",
+      "path": "frontend/src/components/dashboard/WorkflowBanner.tsx",
+      "description": "5-step interactive workflow indicator showing: 1. System Scanning → 2. Patch Detection → 3. Vulnerability Assessment → 4. Patch Recommendations → 5. Patch Management."
+    },
+    {
+      "name": "FleetMetrics",
+      "path": "frontend/src/components/dashboard/FleetMetrics.tsx",
+      "description": "4-card security KPI cluster: Total Hosts Managed (online/offline counts), Vulnerable Hosts %, Open CVEs by Severity, and Fleet Patch Compliance Score (0-100%)."
+    },
+    {
+      "name": "PostureCharts",
+      "path": "frontend/src/components/dashboard/PostureCharts.tsx",
+      "description": "Recharts visualisations: 1. Severity Distribution Pie/Donut with center compliance score; 2. 7-Day Vulnerability Discovery vs Patch Remediation Trend Area Chart."
+    },
+    {
+      "name": "ScanSimulationModal",
+      "path": "frontend/src/components/modals/ScanSimulationModal.tsx",
+      "description": "Agent Scan execution modal with animated terminal output simulating OS collection, software inventory hash checks, CVE advisory lookup, and generated patch recommendations."
+    },
+    {
+      "name": "PatchDeploymentModal",
+      "path": "frontend/src/components/modals/PatchDeploymentModal.tsx",
+      "description": "Simulated multi-stage patch deployment engine: Pre-flight checks → Downloading package → Installing updates → Service verification → Resolving CVE records → Audit log entry."
+    },
+    {
+      "name": "SystemInventoryDrawer",
+      "path": "frontend/src/components/drawers/SystemInventoryDrawer.tsx",
+      "description": "Slide-out sheet detailing a host's OS kernel, installed software catalog (versions, architectures), missing KBs/packages, and active CVE findings with immediate patch buttons."
+    },
+    {
+      "name": "VulnerabilityDetailDialog",
+      "path": "frontend/src/components/dialogs/VulnerabilityDetailDialog.tsx",
+      "description": "Modal detailing CVE advisory: CVSS v3.1 vector breakdown, affected software versions, advisory link, exploit status, and available remediation patch."
+    }
+  ],
+  "motion_and_interactions": {
+    "hover_states": "hover:border-[#38BDF8]/40 hover:bg-[#1E293B]/50 transition-colors duration-150",
+    "scan_pulse": "animate-pulse text-sky-400 font-mono",
+    "status_indicators": "relative flex h-2.5 w-2.5 rounded-full with ping animation on live agents",
+    "progress_bars": "smooth transition-all duration-300 ease-out",
+    "toast_notifications": "Sonner bottom-right rich alerts for scan completions, patch approvals, and deployment successes"
+  },
+  "accessibility": {
+    "wcag_target": "WCAG AA (minimum 4.5:1 text contrast)",
+    "aria_roles": "aria-live='polite' for scan terminal output, role='status' on fleet health chips, role='table' for managed assets",
+    "keyboard_nav": "Full keyboard focus rings (focus:ring-2 focus:ring-sky-500 focus:outline-none)",
+    "data_testid_convention": "All actionable controls and critical data points MUST have data-testid in kebab-case (e.g. data-testid='run-fleet-scan-btn', data-testid='system-row-srv-prod-01', data-testid='deploy-patch-btn-CVE-2024-38063')"
+  },
+  "instructions_to_main_agent": [
+    "1. BACKEND SEEDING (backend/seed.py): Seed at least 8 realistic enterprise servers (Ubuntu 22.04 LTS, Debian 12, RHEL 9.3, Windows Server 2022, Rocky Linux 9, Amazon Linux 2023) with varied software (OpenSSL, nginx, PostgreSQL, Linux Kernel, systemd, Apache Tomcat, Docker, Redis, OpenSSH, curl).",
+    "2. SEED REALISTIC CVE DATA: Include realistic recent CVEs (e.g., CVE-2024-38063 IPv6 RCE [Critical 9.8], CVE-2024-6387 regreSSHion [High 8.1], CVE-2023-44487 HTTP/2 Rapid Reset [High 7.5], CVE-2024-21626 runc Container Escape [High 8.6], CVE-2024-2961 glibc buffer overflow [Critical 9.8], CVE-2024-4577 PHP CGI Argument Injection [Critical 9.8], CVE-2023-38545 curl SOCKS5 overflow [High 7.5], and several Medium/Low advisories).",
+    "3. IMPLEMENT 5-STEP WORKFLOW STATE MACHINE: 1. System Scanning (collects OS version, installed software, update status) -> 2. Patch Detection (identifies missing KBs/updates) -> 3. Vulnerability Assessment (matches inventory against CVE advisories) -> 4. Patch Recommendations (lists fix packages with severity) -> 5. Patch Management (approve, push patch, live progress bar, clear resolved CVE, record result).",
+    "4. API ENDPOINTS IN FASTAPI: /api/stats (fleet summary), /api/systems (list & filter), /api/systems/{id} (detail + software inventory + pending patches), /api/systems/{id}/scan (trigger simulated agent scan), /api/vulnerabilities (list all matched findings), /api/patches (pending & approved updates), /api/patches/deploy (execute patch install batch), /api/activity (audit log history), /api/reset-demo (re-seed button for evaluator convenience).",
+    "5. GRACEFUL FALLBACKS: If backend fetch is loading or fails, render the full UI shell and tactical skeleton cards, never a blank screen or unhandled error crash.",
+    "6. INCLUDE QUICK DEMO ACTIONS: 'Scan All Systems', 'Deploy All Critical Patches', and 'Reset Fleet Demo Data' buttons for quick testing by evaluators.",
+    "7. DATA-TESTID EVERYWHERE: Ensure all buttons, search inputs, modal triggers, checkboxes, and table rows have explicit data-testid attributes for Playwright verification."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": {
+    "theme_tokens": "Ensure frontend/src/index.css uses dark background #090D14 and rich slate/emerald/amber/red tones without muddy gradients.",
+    "button_styling": "Use crisp tactical buttons with 1px border borders and high-contrast text.",
+    "charts": "Recharts tooltips must have dark themed backgrounds (bg-slate-900 border-slate-700 text-slate-100).",
+    "toasts": "Use sonner Toaster in App.tsx with richColors and position='bottom-right'."
+  }
+}
